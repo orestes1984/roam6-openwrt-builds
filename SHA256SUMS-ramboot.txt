@@ -1,0 +1,2 @@
+3007f22ad38c2f02aee010193340d8644ee2c6eafd73bcb76ff1c154317e1eb4  roam6-openwrt-4.4.176-FULL-OS-v22.elf
+441ea69aa4d0325f9e3b1b07010ffc3142c2fcbed44570ae16b9e8d8be04d141  roam6-v22-FULL-OS-ramboot.bin
